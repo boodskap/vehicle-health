@@ -6,6 +6,10 @@ A small box for a car or light van. It asks a bought Bluetooth adapter in the ca
 
 The case is 64 × 51 × 30 mm.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a first prototype. The program compiles and its logic is tested on a computer against made-up answers, but nothing has been printed, wired, or tried with a real adapter or car yet. Have someone qualified check the design and the wiring before you use it.
 
@@ -133,9 +137,7 @@ Solder them before the radio board covers the pads, and check plus and minus wit
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#vehicle-health-reader).
 
 The board replaces the hand wiring and makes the case's screws, USB opening and "forget" hole line up. The radio boards are the same bought ones, and the program does not change.
 
