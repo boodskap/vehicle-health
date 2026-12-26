@@ -10,8 +10,8 @@ The case is 64 × 51 × 30 mm.
 
 ![The board with the radio boards on it](docs/images/pcb_assembled.png)
 
-> [!IMPORTANT]
-> This is a first prototype. The program compiles and its logic is tested on a computer against made-up answers, but nothing has been printed, wired, or tried with a real adapter or car yet. Have someone qualified check the design and the wiring before you use it.
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes.
 
 > [!CAUTION]
 > - **Never near the pedals.** Nothing may hang, slide or fall into the driver's foot space. That goes for the adapter too: if it sticks out where a foot or knee can touch it, do not use it in this car.
