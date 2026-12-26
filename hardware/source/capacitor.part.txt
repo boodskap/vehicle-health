@@ -1,0 +1,10 @@
+partdown 3
+part "Supercapacitor" {
+  bought
+  designation "1.5 F, 5.4 V, Eaton PHV-5R4V155-R"
+  mass 5 g
+  color "#2f5f9e"
+  sketch plan on yz(-10.75 mm) { cans = circle(d: 8.4 mm, center: [-4.2 mm, 4.25 mm]) + circle(d: 8.4 mm, center: [4.2 mm, 4.25 mm]) + rect(8.4 mm, 8.4 mm, center: [0, 4.25 mm]) }
+  body = extrude(plan, 21.5 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

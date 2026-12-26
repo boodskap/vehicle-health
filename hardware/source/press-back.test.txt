@@ -1,0 +1,105 @@
+{
+ "title": "Pressed at the lights",
+ "format": "5.159",
+ "target": 2,
+ "body": "lid",
+ "inputs": [
+  "case.xsize",
+  "case.ysize"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dryg4ht2166136261;axis=z;parts=1q0u4,1,1 i603r,1,1 y568m,1,0;1q0u4:contact=-32,32,-32,32 -7.1,43.9,-7.1,43.9 12.2,27.6,12.2,21.6;i603r:contact=-32,32,-18.2,-0.4 -7.1,43.9,19.5,40.5 12.2,27.6,12.2,18.8;1q0u4:material=ASA;case.xsize @ case.xsize:mm1:64 @ case.xsize=64;case.ysize @ case.ysize:mm1:51 @ case.ysize=51;1q0u4:layout=3260,0,0,18.4,9.8,64,51,15.4;#=17qxxb7",
+  "touches": "0=1;0:1q0u4=1;1=1;1:1q0u4=1;2=1;2:1q0u4=1;3=0;4=0;5=0;6=0;7=0",
+  "strength": "formed=",
+  "answer": "source=dryg4ht2166136261;axis=z;solid=1058623752;strength=2307122335;up=[0,0,1];asked=876989362;seconds=23",
+  "edges": "wx5c8v=x -32~-20.1 -32~32 middle min0:-26.5 min1:-25.6|tie_slots flat [1,0,0] from [-26.5,15.2,21.6] to [-26.5,21.6,26.6] 0t7z-m3x4-100-yhyg-@3t0i|screw_holes hole [0,0,1] from [-25.6,-0.4,21.6] to [-22.8,2.4,26.4] 0t7z-lbb2-314-ly6u-hjv5-@n9sv;dosqjt=x 20.1~32 -32~32 middle min0:26.5 max1:25.6|tie_slots flat [-1,0,0] from [26.5,15.2,21.6] to [26.5,21.6,26.6] 0t7z-s0yb-100-a0cx-@0gfc|screw_holes hole [0,0,1] from [22.8,-0.4,21.6] to [25.6,2.4,26.4] 0t7z-em1k-314-3ye9-4db4-@p148;ncsrb7=y 41.6~43.9 -7.1~43.9 near max:43.9 max0:38.4|light_slit concave [0,0,-1] from [-15,36.4,21.6] to [-14,38.4,27.6] 0t7z-m3x4-157-bahy-@b0xq;zy33k1=x 0~0 -31.2~31.2 near min0:-0.13 min1:1.9,y 34~34 21.6~43.1 middle min2:31.6 min3:36.4,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|words flat [-1,0,0] from [-0.13,30.74,27.3] to [-0.13,31.6,27.6] 0t7z-vrx6-100-5aio-9pra-@5gj8|words flat [1,0,0] from [1.9,27.2,27.3] to [1.9,31.6,27.6] 0t7z-3sth-100-plcu-ojsr-@5gj8|words flat [0,-1,0] from [-2.82,31.6,27.3] to [-0.13,31.6,27.6] 0t7z-u2o5-100-8c14-ucvo-@5gj8|light_slit concave [0,0,-1] from [-6,36.4,21.6] to [-5,38.4,27.6] 0t7z-s0yb-157-m12h-@5uc9;11r8i8u=x 5~5 -31.2~31.2 near min0:4.64 min1:5.71,y 34~34 21.6~43.1 near min2:31.6 max:43.1,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|words flat [1,0,0] from [4.64,29.88,27.3] to [4.64,31.6,27.6] 0t7z-j3id-100-66k0-plcu-@5gj8|words flat [-1,0,0] from [5.71,27.2,27.3] to [5.71,31.6,27.6] 0t7z-5teg-100-rph9-ki6o-@5gj8|words flat [0,-1,0] from [4.64,31.6,27.3] to [5.71,31.6,27.6] 0t7z-6nfo-100-5viq-l1al-@5gj8;gi2mgp=x -5~-5 -31.2~31.2 near max0:-5 max0:-5,y 34~34 21.6~43.1 middle min0:36.4 min1:31.6,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|light_slit concave [0,0,-1] from [-6,36.4,21.6] to [-5,38.4,27.6] 0t7z-s0yb-157-m12h-@5uc9|words flat [0,-1,0] from [-5.81,31.6,27.3] to [-4.74,31.6,27.6] 0t7z-3ryv-100-axfa-l2qb-@5gj8;glf5w4=x 0~0 -31.2~31.2 near max0:-5 min1:1.9,y 39~39 21.6~43.1 near max:43.1 max0:38.4,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|light_slit concave [0,0,-1] from [-6,36.4,21.6] to [-5,38.4,27.6] 0t7z-s0yb-157-m12h-@5uc9|words flat [1,0,0] from [1.9,27.2,27.3] to [1.9,31.6,27.6] 0t7z-3sth-100-plcu-ojsr-@5gj8;8tf8kv=x 0~0 -31.2~31.2 near min0:-0.32 min1:1.9,y 29~29 21.6~43.1 near min2:29.02 min3:28.06,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|words flat [-1,0,0] from [-0.32,29.02,27.3] to [-0.32,29.85,27.6] 0t7z-230l-100-9pra-k8xz-@5gj8|words flat [1,0,0] from [1.9,27.2,27.3] to [1.9,31.6,27.6] 0t7z-3sth-100-plcu-ojsr-@5gj8|words flat [0,1,0] from [-1.75,29.02,27.3] to [-0.32,29.02,27.6] 0t7z-l1wx-100-udqq-ebi6-@5gj8|words flat [0,-1,0] from [-1.75,28.06,27.3] to [-0.13,28.06,27.6] 0t7z-iedh-100-8c14-l2qb-@5gj8"
+ },
+ "partBox": [
+  [-32,-7.1,12.2],
+  [32,43.9,27.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "60 s",
+ "temperature": "75 °C",
+ "clamps": [
+  {
+   "name": "Left wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-32 mm","-20.1 mm"]
+   }
+  },
+  {
+   "name": "Right wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["20.1 mm","32 mm"]
+   }
+  },
+  {
+   "name": "Back wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "y": ["41.6 mm","43.9 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand 1",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": [0,"34 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 2",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": ["5 mm","34 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 3",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": ["-5 mm","34 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 4",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": [0,"39 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 5",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": [0,"29 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  }
+ ]
+}

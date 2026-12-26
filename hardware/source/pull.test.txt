@@ -1,0 +1,57 @@
+{
+ "title": "Pulled off its tape",
+ "format": "5.159",
+ "target": 2,
+ "body": "case",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dryg4ht2166136261;axis=z;parts=4w1e5,1,1 i603r,1,1 y568m,1,1;4w1e5:contact=-32,32,-32,32 -7.1,43.9,-7.1,43.9 -2,21.6,12.2,21.6;i603r:contact=-32,32,-18.2,-0.4 -7.1,43.9,19.5,40.5 -2,21.6,2.2,18.8;y568m:contact=-32,32,-14.3,7.2 -7.1,43.9,1,17.8 -2,21.6,2.3,10.6;4w1e5:material=ASA;#=pfkn3h",
+  "touches": "0=1;0:4w1e5=1;1=1;1:4w1e5=1;2=1;2:4w1e5=1;3=1;3:4w1e5=1;4=0",
+  "strength": "formed=",
+  "answer": "source=dryg4ht2166136261;axis=z;solid=4052956374;strength=2715947586;up=[0,0,1];asked=3610345990;seconds=25"
+ },
+ "partBox": [
+  [-32,-7.1,-2],
+  [32,43.9,21.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "60 s",
+ "temperature": "75 °C",
+ "clamps": [
+  {
+   "name": "Lid screw 1",
+   "faces": [
+    "lid_pilots hole [0,0,-1] from [-25.25,-0.05,12.1] to [-23.15,2.05,21.6] 0t7z-lbb2-313-ly6u-hjv5-@g0p8"
+   ]
+  },
+  {
+   "name": "Lid screw 2",
+   "faces": [
+    "lid_pilots hole [0,0,-1] from [23.15,-0.05,12.1] to [25.25,2.05,21.6] 0t7z-em1k-313-3ye9-4db4-@2x1v"
+   ]
+  },
+  {
+   "name": "Lid screw 3",
+   "faces": [
+    "lid_pilots hole [0,0,-1] from [-25.25,34.75,12.1] to [-23.15,36.85,21.6] 0t7z-bkrc-313-4db4-3ye9-@phe2"
+   ]
+  },
+  {
+   "name": "Lid screw 4",
+   "faces": [
+    "lid_pilots hole [0,0,-1] from [23.15,34.75,12.1] to [25.25,36.85,21.6] 0t7z-seke-313-hjv5-ly6u-@i0f5"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tape",
+   "faces": [
+    "body flat [0,0,-1] from [-31.6,-6.7,-2] to [31.6,43.5,-2] 0t7z-lpm3-98-@rkz7"
+   ],
+   "force": [0,0,"-150 N"]
+  }
+ ]
+}

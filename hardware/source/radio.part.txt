@@ -1,0 +1,11 @@
+partdown 3
+part "Controller and LoRa radio" {
+  bought
+  designation "Seeed XIAO nRF52840 and Wio-SX1262 kit, with antenna"
+  mass 9 g
+  color "#3b5b7a"
+  // rough: outline only. Measure your kit
+  sketch plan on xy { outline = rect(17.8 mm, 21 mm, corner: 1 mm) }
+  body = extrude(plan, 16.6 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

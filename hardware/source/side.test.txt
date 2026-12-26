@@ -1,0 +1,78 @@
+{
+ "title": "Knocked sideways",
+ "format": "5.159",
+ "target": 2,
+ "body": "case",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dryg4ht2166136261;axis=z;parts=4w1e5,1,1 i603r,1,1 y568m,1,1;4w1e5:contact=-32,32,-32,32 -7.1,43.9,-7.1,43.9 -2,21.6,12.2,21.6;i603r:contact=-32,32,-18.2,-0.4 -7.1,43.9,19.5,40.5 -2,21.6,2.2,18.8;y568m:contact=-32,32,-14.3,7.2 -7.1,43.9,1,17.8 -2,21.6,2.3,10.6;4w1e5:layout=3260,0,0,18.4,19.9,64,51,23.6;#=1aq3009",
+  "touches": "0=0;1=1;1:4w1e5=1;2=1;2:4w1e5=1;3=1;3:4w1e5=1;4=1;4:4w1e5=1;5=0",
+  "strength": "formed=",
+  "answer": "source=dryg4ht2166136261;axis=z;solid=4052956374;strength=2715947586;up=[0,0,1];asked=4099491171;seconds=23",
+  "edges": "rsoz16=x 32~32 32~32 near min:32 min:32,y 18.4~18.4 -0.1~36.9 middle min:-0.1 max:36.9,z 14~14 -1.6~21.6 near max:21.6 min:-1.6;1pubw3k=x 32~32 32~32 near min:32 min:32,y 23.4~23.4 -0.1~36.9 middle max:36.9 min:-0.1,z 14~14 -1.6~21.6 near max:21.6 min:-1.6;1o6lcjt=x 32~32 32~32 near min:32 min:32,y 13.4~13.4 -0.1~36.9 middle min:-0.1 max:36.9,z 14~14 -1.6~21.6 near max:21.6 min:-1.6;jawat1=x 32~32 32~32 near min:32 min:32,y 18.4~18.4 -0.1~36.9 middle min:-0.1 max:36.9,z 19~19 -1.6~21.6 near max:21.6 min:-1.6;15tmxya=x 32~32 32~32 near min:32 min:32,y 18.4~18.4 -0.1~36.9 middle min:-0.1 max:36.9,z 9~9 -1.6~21.6 middle min:-1.6 max:21.6"
+ },
+ "partBox": [
+  [-32,-7.1,-2],
+  [32,43.9,21.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "60 s",
+ "temperature": "75 °C",
+ "clamps": [
+  {
+   "name": "Tape",
+   "faces": [
+    "body flat [0,0,-1] from [-31.6,-6.7,-2] to [31.6,43.5,-2] 0t7z-lpm3-98-@rkz7"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand 1",
+   "faces": [
+    "body flat [1,0,0] from [32,-0.1,-1.6] to [32,36.9,21.6] 0t7z-lpm3-100-@g20r"
+   ],
+   "spot": ["32 mm","18.4 mm","14 mm"],
+   "force": ["-30 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Hand 2",
+   "faces": [
+    "body flat [1,0,0] from [32,-0.1,-1.6] to [32,36.9,21.6] 0t7z-lpm3-100-@g20r"
+   ],
+   "spot": ["32 mm","23.4 mm","14 mm"],
+   "force": ["-30 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Hand 3",
+   "faces": [
+    "body flat [1,0,0] from [32,-0.1,-1.6] to [32,36.9,21.6] 0t7z-lpm3-100-@g20r"
+   ],
+   "spot": ["32 mm","13.4 mm","14 mm"],
+   "force": ["-30 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Hand 4",
+   "faces": [
+    "body flat [1,0,0] from [32,-0.1,-1.6] to [32,36.9,21.6] 0t7z-lpm3-100-@g20r"
+   ],
+   "spot": ["32 mm","18.4 mm","19 mm"],
+   "force": ["-30 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Hand 5",
+   "faces": [
+    "body flat [1,0,0] from [32,-0.1,-1.6] to [32,36.9,21.6] 0t7z-lpm3-100-@g20r"
+   ],
+   "spot": ["32 mm","18.4 mm","9 mm"],
+   "force": ["-30 N",0,0],
+   "supports": false
+  }
+ ]
+}

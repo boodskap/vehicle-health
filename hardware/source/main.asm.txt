@@ -1,0 +1,19 @@
+partdown 3
+assembly "Vehicle health reader" {
+  // 1 shows the unit without the circuit board
+  param hand_wired: count = 0 in 0..1 "1 for a unit without the circuit board"
+  use case = part("case.part", hand_wired: hand_wired)
+  use lid = part("lid.part")
+  use radio = part("radio.part")
+  use capacitor = part("capacitor.part")
+  param open = 0 mm in 0..60 mm "Lift the lid"
+  frame lid_at = place(origin: [0, 0, open], z: [0, 0, 1])
+  joint lid_on = fixed(lid_at, lid.home, same_way: true)
+  frame case_at = place(origin: [0, 0, 0], z: [0, 0, 1])
+  joint case_on = fixed(case_at, case.home, same_way: true)
+  // Drawn as in a unit wired by hand. On the circuit board they lie side by side
+  frame radio_at = place(origin: [-9.3 mm, 30 mm, 2.2 mm], z: [0, 0, 1])
+  joint radio_in = fixed(radio_at, radio.foot, same_way: true)
+  frame capacitor_at = place(origin: [-3.55 mm, 9.4 mm, 2.2 mm], z: [0, 0, 1])
+  joint capacitor_in = fixed(capacitor_at, capacitor.foot, same_way: true)
+}

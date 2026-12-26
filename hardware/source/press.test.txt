@@ -1,0 +1,105 @@
+{
+ "title": "Pressed hard, hot car",
+ "format": "5.159",
+ "target": 2,
+ "body": "lid",
+ "inputs": [
+  "case.xsize",
+  "case.ysize"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dryg4ht2166136261;axis=z;parts=1q0u4,1,1 i603r,1,1 y568m,1,0;1q0u4:contact=-32,32,-32,32 -7.1,43.9,-7.1,43.9 12.2,27.6,12.2,21.6;i603r:contact=-32,32,-18.2,-0.4 -7.1,43.9,19.5,40.5 12.2,27.6,12.2,18.8;1q0u4:material=ASA;case.xsize @ case.xsize:mm1:64 @ case.xsize=64;case.ysize @ case.ysize:mm1:51 @ case.ysize=51;1q0u4:layout=3260,0,0,18.4,9.8,64,51,15.4;#=17qxxb7",
+  "touches": "0=1;0:1q0u4=1;1=1;1:1q0u4=1;2=1;2:1q0u4=1;3=0;4=0;5=0;6=0;7=0",
+  "strength": "formed=",
+  "answer": "source=dryg4ht2166136261;axis=z;solid=1058623752;strength=2307122335;up=[0,0,1];asked=4053008509;seconds=22",
+  "edges": "wx5c8v=x -32~-20.1 -32~32 middle min0:-26.5 min1:-25.6|tie_slots flat [1,0,0] from [-26.5,15.2,21.6] to [-26.5,21.6,26.6] 0t7z-m3x4-100-yhyg-@3t0i|screw_holes hole [0,0,1] from [-25.6,-0.4,21.6] to [-22.8,2.4,26.4] 0t7z-lbb2-314-ly6u-hjv5-@n9sv;dosqjt=x 20.1~32 -32~32 middle min0:26.5 max1:25.6|tie_slots flat [-1,0,0] from [26.5,15.2,21.6] to [26.5,21.6,26.6] 0t7z-s0yb-100-a0cx-@0gfc|screw_holes hole [0,0,1] from [22.8,-0.4,21.6] to [25.6,2.4,26.4] 0t7z-em1k-314-3ye9-4db4-@p148;ncsrb7=y 41.6~43.9 -7.1~43.9 near max:43.9 max0:38.4|light_slit concave [0,0,-1] from [-15,36.4,21.6] to [-14,38.4,27.6] 0t7z-m3x4-157-bahy-@b0xq;sydkd0=x 0~0 -24.3~24.3 middle min:-24.3 max:24.3,y 18.4~18.4 15.2~21.6 middle min:15.2 max:21.6,z 26.6~26.6 26.6~26.6 near min:26.6 min:26.6;f3c0c7=x 5~5 -24.3~24.3 middle max:24.3 min:-24.3,y 18.4~18.4 15.2~21.6 middle min:15.2 max:21.6,z 26.6~26.6 26.6~26.6 near min:26.6 min:26.6;9z9920=x -5~-5 -24.3~24.3 middle min:-24.3 max:24.3,y 18.4~18.4 15.2~21.6 middle min:15.2 max:21.6,z 26.6~26.6 26.6~26.6 near min:26.6 min:26.6;j2sg03=x 0~0 -31.2~31.2 near min0:-0.13 min1:1.9,y 23.4~23.4 21.6~43.1 near min:21.6 min2:27.2,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|words flat [-1,0,0] from [-0.13,27.2,27.3] to [-0.13,28.06,27.6] 0t7z-yogf-100-5aio-k8xz-@5gj8|words flat [1,0,0] from [1.9,27.2,27.3] to [1.9,31.6,27.6] 0t7z-3sth-100-plcu-ojsr-@5gj8|words flat [0,1,0] from [-2.82,27.2,27.3] to [-0.13,27.2,27.6] 0t7z-egtb-100-9nug-083n-@5gj8;35to1d=x 0~0 -31.2~31.2 near min0:-0.17 min1:0.97,y 13.4~13.4 -6.3~15.2 near max:15.2 min2:8.2,z 27.6~27.6 27.6~27.6 near min:27.6 min:27.6|words flat [1,0,0] from [-0.17,5.4,27.3] to [-0.17,8.2,27.6] 0t7z-gsm3-100-106t-6l9q-@adaf|words concave [0,0,-1] from [0.97,8.17,27.3] to [1.26,8.2,27.6] 0t7z-nq0y-100-itt7-hzgg-@adaf|words flat [0,-1,0] from [-0.17,8.2,27.3] to [0.97,8.2,27.6] 0t7z-gwx3-100-5zuh-xstj-@adaf"
+ },
+ "partBox": [
+  [-32,-7.1,12.2],
+  [32,43.9,27.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "60 s",
+ "temperature": "75 °C",
+ "clamps": [
+  {
+   "name": "Left wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-32 mm","-20.1 mm"]
+   }
+  },
+  {
+   "name": "Right wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["20.1 mm","32 mm"]
+   }
+  },
+  {
+   "name": "Back wall",
+   "faces": [
+    "plate flat [0,0,-1] from [-32,-7.1,21.6] to [32,43.9,21.6] 0t7z-lpm3-96-@cva5"
+   ],
+   "rests": true,
+   "between": {
+    "y": ["41.6 mm","43.9 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand 1",
+   "faces": [
+    "tie_groove flat [0,0,1] from [-24.3,15.2,26.6] to [24.3,21.6,26.6] 0t7z-rmna-100-lmh0-eh6d-@xjbc"
+   ],
+   "spot": [0,"18.4 mm","26.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 2",
+   "faces": [
+    "tie_groove flat [0,0,1] from [-24.3,15.2,26.6] to [24.3,21.6,26.6] 0t7z-rmna-100-lmh0-eh6d-@xjbc"
+   ],
+   "spot": ["5 mm","18.4 mm","26.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 3",
+   "faces": [
+    "tie_groove flat [0,0,1] from [-24.3,15.2,26.6] to [24.3,21.6,26.6] 0t7z-rmna-100-lmh0-eh6d-@xjbc"
+   ],
+   "spot": ["-5 mm","18.4 mm","26.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 4",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,21.6,27.6] to [31.2,43.1,27.6] 0t7z-gbda-86-27bm-da0n-@69vo"
+   ],
+   "spot": [0,"23.4 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  },
+  {
+   "name": "Hand 5",
+   "faces": [
+    "plate flat [0,0,1] from [-31.2,-6.3,27.6] to [31.2,15.2,27.6] 0t7z-ruii-89-da0n-4qc6-@69vo"
+   ],
+   "spot": [0,"13.4 mm","27.6 mm"],
+   "force": [0,0,"-30 N"],
+   "supports": false
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "model": "model.json",
+ "out": "../../docs/images",
+ "looks": {
+  "capacitor": "blue",
+  "radio": "xiao_radio:180"
+ },
+ "cutaway": {
+  "cut": [
+   "lid",
+   "case"
+  ],
+  "plane": {
+   "axis": "x",
+   "at": 0.6,
+   "remove": "+"
+  },
+  "view": [
+   1,
+   -0.45,
+   0.45
+  ],
+  "scene": [
+   {
+    "name": "shelf",
+    "box": [
+     104,
+     84,
+     5
+    ],
+    "at": [
+     0,
+     22,
+     -6.2
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "tape",
+    "box": [
+     50,
+     40,
+     1.7
+    ],
+    "at": [
+     0,
+     18.4,
+     -2.85
+    ],
+    "look": "black"
+   },
+   {
+    "name": "plug",
+    "box": [
+     12,
+     20,
+     7
+    ],
+    "at": [
+     -9.3,
+     51.5,
+     17
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "cable",
+    "cylinder": [
+     1.9,
+     16
+    ],
+    "axis": "y",
+    "at": [
+     -9.3,
+     69,
+     17
+    ],
+    "look": "black"
+   }
+  ],
+  "labels": {
+   "radio": [
+    "XIAO + LoRa radio",
+    "asks the adapter by Bluetooth"
+   ],
+   "capacitor": [
+    "Supercapacitor",
+    "power for the last report"
+   ],
+   "lid": [
+    "Lid",
+    "4 screws, slot for the lights"
+   ],
+   "case": [
+    "Case",
+    "ASA, stays firm in a warm car"
+   ],
+   "tape": [
+    "Hook-and-loop tape",
+    "holds it to the shelf"
+   ],
+   "plug": [
+    "USB plug",
+    "from the car charger"
+   ]
+  }
+ },
+ "exploded": {
+  "view": [
+   0.55,
+   -1,
+   0.7
+  ],
+  "rows": [
+   "lid",
+   [
+    "radio",
+    "capacitor"
+   ],
+   "case"
+  ],
+  "labels": {
+   "lid": [
+    "Lid",
+    "printed, 4 screws M2.5"
+   ],
+   "radio": [
+    "XIAO nRF52840 + LoRa",
+    "Wio-SX1262, 865 MHz"
+   ],
+   "capacitor": [
+    "Supercapacitor",
+    "1.5 F, 5.4 V, no lithium"
+   ],
+   "case": [
+    "Case",
+    "printed"
+   ]
+  }
+ }
+}

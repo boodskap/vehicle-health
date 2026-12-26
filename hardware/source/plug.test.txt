@@ -1,0 +1,47 @@
+{
+ "title": "Cable tugged",
+ "format": "5.159",
+ "target": 2,
+ "body": "case",
+ "inputs": [],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dryg4ht2166136261;axis=z;parts=4w1e5,1,1 i603r,1,1 y568m,1,1;4w1e5:contact=-32,32,-32,32 -7.1,43.9,-7.1,43.9 -2,21.6,12.2,21.6;i603r:contact=-32,32,-18.2,-0.4 -7.1,43.9,19.5,40.5 -2,21.6,2.2,18.8;y568m:contact=-32,32,-14.3,7.2 -7.1,43.9,1,17.8 -2,21.6,2.3,10.6;#=1pydsh9",
+  "strength": "formed=",
+  "answer": "source=dryg4ht2166136261;axis=z;solid=4052956374;strength=2715947586;up=[0,0,1];asked=1640002154;seconds=14"
+ },
+ "partBox": [
+  [-32,-7.1,-2],
+  [32,43.9,21.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": "60 s",
+ "temperature": "75 °C",
+ "clamps": [
+  {
+   "name": "Tape",
+   "faces": [
+    "body flat [0,0,-1] from [-31.6,-6.7,-2] to [31.6,43.5,-2] 0t7z-lpm3-98-@rkz7"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Board screw 1",
+   "faces": [
+    "pilots hole [0,0,-1] from [-17.6,-2.6,0.9] to [-16,-1,4.5] 0t7z-m3x4-314-6m0t-@6dmy"
+   ],
+   "force": [0,"30 N",0],
+   "supports": false
+  },
+  {
+   "name": "Board screw 2",
+   "faces": [
+    "pilots hole [0,0,-1] from [16,-2.6,0.9] to [17.6,-1,4.5] 0t7z-s0yb-314-srgy-@99ep"
+   ],
+   "force": [0,"30 N",0],
+   "supports": false
+  }
+ ]
+}

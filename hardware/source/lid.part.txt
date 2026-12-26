@@ -1,0 +1,32 @@
+partdown 3
+part "Lid" {
+  material "ASA"
+  color "#ece9e1"
+  made by print(walls: 6, infill: 100)
+  or made by print(walls: 6, infill: 100), material "PC"
+  sketch plan on xy(21.6 mm) { outline = rect(64 mm, 51 mm, center: [0, 18.4 mm], corner: 7 mm) }
+  plate = extrude(plan, 6 mm)
+  soft = chamfer(edges(plate.top, plate.sides), 0.8 mm)
+  // Tube that leads a paper clip to the button on the circuit board
+  sketch tube_plan on plate.bottom { tube = circle(d: 6 mm, center: [13.65 mm, -6.75 mm]) }
+  tube = extrude(tube_plan, 9.4 mm)
+  clip_way = hole(tube.end, at: [13.65 mm, -6.75 mm], d: 2.6 mm)
+  let screws = [[-24.2 mm, 1 mm], [24.2 mm, 1 mm], [-24.2 mm, 35.8 mm], [24.2 mm, 35.8 mm]]
+  screw_holes = hole(plate.top, at: screws, d: 2.8 mm, countersink_d: 5.2 mm)
+  // The cable tie lies in a groove, so that it can't slip off
+  sketch groove_plan on plate.top { groove = rect(68 mm, 6.4 mm, center: [0, 18.4 mm]) }
+  tie_groove = cut(groove_plan, depth: 1 mm)
+  sketch tie_plan on tie_groove.floor { slots = repeat(rect(2.2 mm, 6.4 mm), at: [[-25.4 mm, 18.4 mm], [25.4 mm, 18.4 mm]]) }
+  tie_slots = cut(tie_plan, depth: 7 mm)
+  // The little lights on the XIAO shine through here
+  sketch light_plan on plate.top { slit = slot(from: [-14 mm, 37.4 mm], to: [-6 mm, 37.4 mm], width: 2 mm) }
+  light_slit = cut(light_plan)
+  sketch words_plan on plate.top {
+    name = text("VEHICLE HEALTH", height: 4.4 mm, font: bold, at: [0, 27.2 mm], align: center)
+    button = text("FORGET", height: 2.8 mm, font: bold, at: [2 mm, 5.4 mm], align: center)
+    place = text("KEEP OUT OF THE SUN", height: 2.8 mm, font: bold, at: [0, -2.6 mm], align: center)
+  }
+  words = cut(words_plan, depth: 0.3 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(plate.top, at: [0, 18.4 mm])
+}

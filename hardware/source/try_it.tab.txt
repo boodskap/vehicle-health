@@ -1,0 +1,118 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.159",
+ "physics": 8,
+ "result": "simulated",
+ "place": "garage",
+ "about": "The reader held by its tape on a tray in the car",
+ "design": {
+  "fixed": true,
+  "at": [
+   0,
+   0,
+   "9 mm"
+  ]
+ },
+ "props": {
+  "tray": {
+   "material": "ABS",
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "260 mm",
+      "190 mm",
+      "8 mm"
+     ],
+     "at": [
+      0,
+      "10 mm",
+      "4 mm"
+     ],
+     "color": "#2d3036",
+     "round": "3 mm"
+    },
+    {
+     "box": [
+      "260 mm",
+      "6 mm",
+      "40 mm"
+     ],
+     "at": [
+      0,
+      "108 mm",
+      "20 mm"
+     ],
+     "color": "#2d3036"
+    }
+   ]
+  },
+  "phone": {
+   "model": "phone",
+   "at": [
+    "-85 mm",
+    "20 mm",
+    "9 mm"
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "-30 deg",
+   "35 deg"
+  ],
+  "at": [
+   0,
+   0,
+   "20 mm"
+  ],
+  "span": "260 mm"
+ },
+ "scenes": [
+  {
+   "title": "Press and tug",
+   "duration": "5 s",
+   "expect": [
+    "design stays upright"
+   ],
+   "inputs": [
+    "55 mm <= case.xsize <= 70 mm"
+   ],
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "1 s",
+     "push": [
+      "lid",
+      0,
+      "18.4 mm",
+      "26.6 mm"
+     ],
+     "force": [
+      0,
+      0,
+      "-60 N"
+     ],
+     "button": "Press the lid"
+    },
+    {
+     "t": "3 s",
+     "for": "1 s",
+     "push": [
+      "case",
+      "32 mm",
+      "18.4 mm",
+      "14 mm"
+     ],
+     "force": [
+      "-60 N",
+      0,
+      0
+     ],
+     "button": "Knock it"
+    }
+   ]
+  }
+ ]
+}
